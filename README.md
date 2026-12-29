@@ -16,15 +16,15 @@ After reboot, run with `--verify` to check host kernel parameters, ROM file, VM 
 
 ## Quick start (one-liner)
 
-Publish this repository on GitHub, then replace `<OWNER>/<REPO>` (and the branch if not `main`) below.
+Run these commands on the Proxmox VE host as root. The second curl uses the ghproxy mirror as a fallback.
 
 Interactive run:
 
-    (curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/<OWNER>/<REPO>/main/fix-i915-sriov-code43.sh || curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/<OWNER>/<REPO>/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101
+    (curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh || curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101
 
 Unattended run (auto-reboot if a host reboot is required):
 
-    (curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/<OWNER>/<REPO>/main/fix-i915-sriov-code43.sh || curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/<OWNER>/<REPO>/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101 --yes
+    (curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh || curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101 --yes
 
 Dry-run and verification:
 
