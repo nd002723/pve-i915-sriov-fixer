@@ -20,11 +20,11 @@ Run these commands on the Proxmox VE host as root. The second curl uses the ghpr
 
 Interactive run:
 
-    (curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh || curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101
+    (curl -Lf --connect-timeout 10 --max-time 60 -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh || curl -Lf --connect-timeout 10 --max-time 60 -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101
 
 Unattended run (auto-reboot if a host reboot is required):
 
-    (curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh || curl -Lf -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101 --yes
+    (curl -Lf --connect-timeout 10 --max-time 60 -o /tmp/fix-i915-sriov-code43.sh https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh || curl -Lf --connect-timeout 10 --max-time 60 -o /tmp/fix-i915-sriov-code43.sh https://mirror.ghproxy.com/https://raw.githubusercontent.com/nd002723/pve-i915-sriov-fixer/main/fix-i915-sriov-code43.sh) && chmod +x /tmp/fix-i915-sriov-code43.sh && /tmp/fix-i915-sriov-code43.sh 101 --yes
 
 Dry-run and verification:
 
